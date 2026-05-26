@@ -1,0 +1,235 @@
+/* Pengaturan dasar halaman */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Font dimodernisasi */
+    margin: 0;
+    padding: 20px;
+    background-color: #f0f4f8; /* Biru keabu-abuan yang sangat lembut dan modern */
+    color: #2d3748; /* Warna teks abu-abu gelap agar lebih nyaman dibaca daripada hitam pekat */
+}
+
+/* Membungkus seluruh elemen web menggunakan Flexbox */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border: none; /* Garis tepi dihapus agar lebih bersih */
+    border-radius: 12px; /* Membuat sudut membulat */
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.08); /* Bayangan dibuat lebih halus dan elegan */
+    display: flex;       
+    flex-wrap: wrap; 
+    overflow: hidden; /* Mencegah warna meluber dari sudut yang membulat */    
+}
+
+/* Pengaturan Header */
+.header {
+    width: 100%; 
+    background-color: #0f7a73; /* Hijau Teal yang segar dan elegan */
+    color: #ffffff;
+    text-align: center;
+    padding: 30px;
+    border-bottom: 4px solid #f2a900; /* Garis bawah warna emas/kuning mustard sbg aksen */
+    box-sizing: border-box;
+}
+
+/* Pengaturan Sidebar (Kiri) */
+.sidebar {
+    width: 25%;
+    background-color: #fafbfc; /* Putih sedikit keabu-abuan agar beda tipis dengan konten */
+    padding: 25px 20px;
+    box-sizing: border-box;
+    border-right: 1px solid #e2e8f0;
+}
+
+.sidebar ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 12px;
+}
+
+.sidebar ul li a {
+    text-decoration: none;
+    color: #4a5568;
+    font-size: 16px; /* Dikecilkan sedikit agar lebih proporsional */
+    font-weight: 600;
+    display: block;
+    padding: 12px 15px;
+    background-color: #edf2f7; /* Abu-abu kebiruan terang untuk tombol menu */
+    border-radius: 8px;
+    text-align: left; /* Teks menu rata kiri biasanya terlihat lebih profesional */
+    transition: all 0.3s ease; /* Menambahkan efek animasi halus saat disentuh */
+}
+
+/* Menandai menu halaman yang sedang aktif dibuka & saat disentuh */
+.sidebar ul li a.active,
+.sidebar ul li a:hover {
+    background-color: #0f7a73; /* Berubah menjadi hijau teal */
+    color: #ffffff;
+    transform: translateX(5px); /* Efek tombol bergeser sedikit ke kanan saat di-hover */
+    box-shadow: 0 4px 6px rgba(15, 122, 115, 0.2);
+}
+
+/* Pengaturan Content (Kanan) */
+.content {
+    width: 75%;
+    padding: 35px;
+    box-sizing: border-box;
+}
+
+.content h2 {
+    color: #0f7a73; /* Judul disamakan dengan warna header */
+    margin-top: 0;
+    font-size: 26px;
+    border-bottom: 2px dashed #e2e8f0; /* Tambahan garis putus-putus di bawah judul */
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.content p {
+    line-height: 1.7;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+/* Pengaturan Gambar utama tunggal */
+.content > img {
+    width: 100%;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Pengaturan khusus gambar Profil agar membentuk kotak (Grid) */
+.galeri-candi {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 15px; 
+    margin-bottom: 20px;
+}
+
+.galeri-candi img {
+    width: 100%; 
+    height: 180px; 
+    object-fit: cover; 
+    border-radius: 10px;
+    margin-bottom: 0; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+/* Efek gambar membesar sedikit saat disentuh */
+.galeri-candi img:hover {
+    transform: scale(1.03);
+}
+
+/* Kotak informasi tambahan untuk halaman kontak */
+.kontak-box {
+    background-color: #e6fffa; /* Hijau mint yang sangat terang */
+    border-left: 5px solid #0f7a73;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 0 8px 8px 0;
+}
+
+/* Pengaturan Footer */
+.footer {
+    width: 100%; 
+    background-color: #2d3748; /* Abu-abu kebiruan gelap, lebih modern dari hitam */
+    color: #e2e8f0;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* ========================================================
+   KODE BARU: Pengaturan untuk Formulir Kontak
+   ======================================================== */
+.form-masukan {
+    margin-top: 35px; /* Jarak dari kotak informasi di atasnya */
+}
+
+.form-masukan h3 {
+    color: #2d3748;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #4a5568;
+    font-weight: 500;
+}
+
+/* Memanjangkan kotak teks dan memberi garis tepi */
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 15px;
+    box-sizing: border-box; /* Penting agar input tidak keluar batas */
+}
+
+/* Mengubah warna tepi kotak saat diklik */
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #0f7a73;
+    outline: none;
+    box-shadow: 0 0 5px rgba(15, 122, 115, 0.2);
+}
+
+/* Desain tombol hijau */
+.btn-kirim {
+    background-color: #1abc9c; /* Warna hijau tosca */
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+    transition: background-color 0.3s;
+}
+
+.btn-kirim:hover {
+    background-color: #16a085; /* Warna hijau sedikit lebih gelap saat disentuh mouse */
+}
+
+/* ========================================================
+   KODE BARU: Pengaturan Tabel Kontak agar Titik Dua Sejajar
+   ======================================================== */
+.tabel-kontak {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabel-kontak td {
+    padding-bottom: 12px;
+    vertical-align: top;
+    line-height: 1.6;
+}
+
+.tabel-kontak .label {
+    width: 210px; /* Menentukan lebar kolom teks label */
+    color: #2d3748;
+}
+
+.tabel-kontak .titik-dua {
+    width: 20px; /* Jarak ruang khusus untuk titik dua */
+    text-align: center;
+    font-weight: bold;
+}
